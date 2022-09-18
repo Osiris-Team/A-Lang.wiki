@@ -1,0 +1,3 @@
+- This Wiki contains the A specification with detailed examples.
+- It's recommended to read it like a book because each section assumes knowledge of the previous section.
+- After reading it you will be familiar with the complete language and know how to develop applications of any kind with it.
